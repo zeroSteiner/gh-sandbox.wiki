@@ -1,6 +1,6 @@
 Welcome to the gh-sandbox wiki!
 
-.. _abc0001:
+<a name="abc0001"></a>
 
 Some Section Title
 ------------------
